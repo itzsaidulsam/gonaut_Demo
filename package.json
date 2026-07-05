@@ -1,0 +1,15 @@
+{
+  "name": "admin-fee-automation",
+  "version": "1.0.0",
+  "description": "Admin Fee Auto Transfer API for Smart Yield",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.3.1",
+    "ethers": "5.7.2",
+    "express": "^4.18.2"
+  }
+}
